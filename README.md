@@ -139,7 +139,9 @@ the tunnel.
 | Trigger the light from outside your machine| [Expose with cloudflared](docs/cloudflared.md)   |
 | Fix a device that does not respond          | [Troubleshooting](docs/troubleshooting.md)        |
 | Publish a new version                       | [Releasing](docs/releasing.md)                    |
-| Understand why it is built this way         | [Decision records](docs/adr/index.md)             |
+| See how the binary is structured (C4 model) | [Architecture](docs/architecture.md)             |
+| Read the reverse-engineered USB protocol    | [Device protocol](docs/device-protocol.md)       |
+| Understand why it is built this way          | [Decision records](docs/adr/index.md)             |
 
 Browse the full set as a site with `mise run docs`.
 

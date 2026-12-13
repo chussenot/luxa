@@ -13,4 +13,6 @@ over USB.
 | Trigger the light from outside your machine  | [Expose with cloudflared](cloudflared.md) |
 | Fix a device that does not respond           | [Troubleshooting](troubleshooting.md)   |
 | Publish a new version                        | [Releasing](releasing.md)               |
+| See how the binary is structured (C4 model)   | [Architecture](architecture.md)        |
+| Read the reverse-engineered USB protocol    | [Device protocol](device-protocol.md)  |
 | Understand why it is built this way          | [Decision records](adr/index.md)        |
