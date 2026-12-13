@@ -51,8 +51,8 @@ C4Container
     Person(user, "User")
     System_Ext(ci, "External systems", "CI, alerts, home automation")
     Container_Boundary(b, "luxa binary") {
-        Container(cli, "luxa &lt;command&gt;", "clap CLI: flash, blink, color, off, colors, behaviors, serve")
-        Container(srv, "luxa serve", "axum HTTP server: /webhook/&lt;name&gt;, /run, /health")
+        Container(cli, "luxa CLI", "clap CLI: flash, blink, color, off, colors, behaviors, serve")
+        Container(srv, "luxa serve", "axum HTTP server: /webhook/{name}, /run, /health")
         Container(core, "Shared core", "config.rs · behaviors.rs · color.rs · controller.rs · device.rs")
     }
     Container_Ext(flag, "Luxafor Flag", "USB HID device")
@@ -89,7 +89,8 @@ C4Component
     Rel(behaviors, device, "set_color / off / blink / strobe / fade / wave")
     Rel(config, behaviors, "validates behavior names")
     Rel(config, color, "validates colours")
-    Rel(device, device, "see device-protocol.md", "8-byte packets")
+    Container_Ext(flag, "Luxafor Flag", "USB HID, 04d8:f372 — see device-protocol.md")
+    Rel(device, flag, "8-byte interrupt OUT packets", "USB via nusb")
 ```
 
 | Module | Responsibility | Why it exists |

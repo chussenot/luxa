@@ -31,7 +31,7 @@ webhooks:
     behavior: fast_blink
     color: "#ff0033"
   idle:
-    behavior: "off"      # quote it — bare `off` is a YAML boolean
+    behavior: "off"      # quote it — YAML 1.1 tools read bare `off` as false
 ```
 
 - **behavior** — one of the [behaviors](api.md#behaviors).

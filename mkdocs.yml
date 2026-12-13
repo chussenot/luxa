@@ -41,7 +41,8 @@ nav:
   - Explanation:
       - Architecture: architecture.md
       - Device protocol: device-protocol.md
-      - Decision records: adr/index.md
-      - 0000 Record architecture decisions: adr/0000-record-architecture-decisions.md
-      - 0001 YAML webhooks to behaviors: adr/0001-yaml-webhooks-to-luxafor-behaviors.md
-      - 0002 Rewrite in Rust: adr/0002-rewrite-in-rust.md
+      - Decision records:
+          - Overview: adr/index.md
+          - 0000 Record architecture decisions: adr/0000-record-architecture-decisions.md
+          - 0001 YAML webhooks to behaviors: adr/0001-yaml-webhooks-to-luxafor-behaviors.md
+          - 0002 Rewrite in Rust: adr/0002-rewrite-in-rust.md

@@ -56,6 +56,7 @@ Shortcuts defined in `mise.toml`, run with `mise run <task>`:
 
 | Task                                   | Runs                                        |
 |----------------------------------------|---------------------------------------------|
+| `install`, `build`                     | `cargo build` / `cargo build --release`     |
 | `flash`, `blink`, `off`                | The matching command with its defaults      |
 | `colors`, `behaviors`                  | The matching listing                        |
 | `demo`                                 | A short cycle of effects on the device      |

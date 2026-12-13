@@ -22,7 +22,9 @@ flowchart LR
 
 ## Prerequisites
 
-- `cloudflared` installed (you already have it).
+- `cloudflared` installed — `mise install` provides it (it is pinned in
+  `mise.toml`), or install it from
+  [Cloudflare's downloads](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/downloads/).
 - The server running locally:
 
   ```bash
@@ -51,9 +53,9 @@ Characteristics:
 
 ## Option B — Named tunnel (persistent, your own domain)
 
-For a stable URL on a domain you manage in Cloudflare. The `unable to find
-config file` message you saw just means no named tunnel is configured yet —
-here's the setup.
+For a stable URL on a domain you manage in Cloudflare. (If `cloudflared`
+reports `unable to find config file`, no named tunnel is configured yet — the
+steps below set one up.)
 
 1. **Authenticate** (opens a browser to pick a zone/domain):
 
@@ -73,7 +75,7 @@ here's the setup.
 
    ```yaml
    tunnel: luxa
-   credentials-file: /home/chussenot/.cloudflared/<TUNNEL-UUID>.json
+   credentials-file: ~/.cloudflared/<TUNNEL-UUID>.json
 
    ingress:
      - hostname: luxa.example.com      # a host on your Cloudflare domain

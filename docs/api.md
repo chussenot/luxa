@@ -14,12 +14,13 @@ overridable with `--host`/`--port`).
 
 ## Status codes
 
-| Code  | Meaning                                             |
-|-------|-----------------------------------------------------|
-| `200` | Behavior ran on the device                          |
-| `400` | Malformed `POST /run` body (unknown behavior or colour) |
-| `404` | Unknown webhook name (body lists the known names)  |
-| `503` | Device unreachable (e.g. permission problem)       |
+| Code  | Meaning                                                       |
+|-------|---------------------------------------------------------------|
+| `200` | Behavior ran on the device                                    |
+| `400` | Invalid `POST /run` body: unknown behavior, unknown colour, or unparseable JSON |
+| `404` | Unknown webhook name (body lists the known names)             |
+| `422` | `POST /run` body is valid JSON but has wrong or missing fields |
+| `503` | Device unreachable (e.g. permission problem)                  |
 
 ## Bodies
 

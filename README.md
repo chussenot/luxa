@@ -134,19 +134,19 @@ the tunnel.
 [`docs/`](docs/) by [GitHub Pages](.github/workflows/pages.yml) on every push to
 `master`). Browse locally with `mise run docs`.
 
-| If you want to…                             | Read                                              |
-|---------------------------------------------|---------------------------------------------------|
-| Build it and light the device once (tutorial) | [Getting started](docs/getting-started.md)       |
-| Map HTTP calls to light behaviors (how-to)  | [Webhooks](docs/webhooks.md)                      |
-| Keep the server running across reboots      | [Run as a service](docs/systemd.md)               |
-| Trigger the light from outside your machine| [Expose with cloudflared](docs/cloudflared.md)   |
-| Fix a device that does not respond          | [Troubleshooting](docs/troubleshooting.md)        |
-| Publish a new version                       | [Releasing](docs/releasing.md)                    |
-| Look up a command, flag or colour (reference) | [CLI reference](docs/cli.md)                     |
-| Look up an endpoint or status code (reference) | [HTTP API reference](docs/api.md)              |
-| See how the binary is structured (C4 model) | [Architecture](docs/architecture.md)             |
-| Read the reverse-engineered USB protocol    | [Device protocol](docs/device-protocol.md)       |
-| Understand why it is built this way          | [Decision records](docs/adr/index.md)             |
+| If you want to…                                | Read                                            |
+|------------------------------------------------|-------------------------------------------------|
+| Build it and light the device once (tutorial)  | [Getting started](docs/getting-started.md)      |
+| Map HTTP calls to light behaviors (how-to)     | [Webhooks](docs/webhooks.md)                     |
+| Keep the server running across reboots         | [Run as a service](docs/systemd.md)              |
+| Trigger the light from outside your machine   | [Expose with cloudflared](docs/cloudflared.md)  |
+| Fix a device that does not respond             | [Troubleshooting](docs/troubleshooting.md)       |
+| Publish a new version                          | [Releasing](docs/releasing.md)                   |
+| Look up a command, flag or colour (reference)  | [CLI reference](docs/cli.md)                     |
+| Look up an endpoint or status code (reference) | [HTTP API reference](docs/api.md)                |
+| See how the binary is structured (C4 model)    | [Architecture](docs/architecture.md)             |
+| Read the reverse-engineered USB protocol       | [Device protocol](docs/device-protocol.md)       |
+| Understand why it is built this way            | [Decision records](docs/adr/index.md)            |
 
 ## Tested hardware
 

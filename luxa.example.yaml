@@ -35,5 +35,5 @@ webhooks:
     color: magenta
 
   idle:
-    # Note: bare `off` is YAML's boolean; quoting is clearest (works either way).
+    # Quoted so YAML 1.1 tools (which read bare `off` as a boolean) agree.
     behavior: "off"
