@@ -130,6 +130,10 @@ the tunnel.
 
 ## Documentation
 
+📖 The docs are published at **https://chussenot.github.io/luxa/** (built from
+[`docs/`](docs/) by [GitHub Pages](.github/workflows/pages.yml) on every push to
+`master`). Browse locally with `mise run docs`.
+
 | If you want to…                             | Read                                              |
 |---------------------------------------------|---------------------------------------------------|
 | Build it and light the device once          | [Getting started](docs/getting-started.md)       |
@@ -142,8 +146,6 @@ the tunnel.
 | See how the binary is structured (C4 model) | [Architecture](docs/architecture.md)             |
 | Read the reverse-engineered USB protocol    | [Device protocol](docs/device-protocol.md)       |
 | Understand why it is built this way          | [Decision records](docs/adr/index.md)             |
-
-Browse the full set as a site with `mise run docs`.
 
 ## Tested hardware
 
