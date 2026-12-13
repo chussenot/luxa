@@ -1,6 +1,12 @@
 # Getting started
 
-Build `luxa`, give your user access to the device, and light it once.
+In this tutorial you will **build `luxa`, give your user access to the device,
+and light it once** — by the end you will have run your first command against
+real hardware. No prior experience with `luxa` is needed.
+
+**Prerequisites:** a [Luxafor Flag 1 (USB)](https://luxafor.com/product/flag2/)
+plugged in, and [`mise`](https://mise.jdx.dev/) installed. On Linux you will also
+need `sudo` once, for the udev rule below.
 
 ## 1. Install the toolchain and build
 

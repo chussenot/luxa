@@ -23,21 +23,22 @@ markdown_extensions:
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
 
-# Ordered by what a reader needs next: try it, look things up, run it for real,
-# fix it, understand why it is built this way.
+# Organized by Diátaxis: learn by doing (tutorial), solve a task (how-to),
+# look facts up (reference), understand the why (explanation).
 nav:
   - Home: index.md
   - Tutorial:
       - Getting started: getting-started.md
-  - Reference:
-      - CLI: cli.md
+  - How-to guides:
       - Webhooks: webhooks.md
-  - Operations:
       - Run as a service: systemd.md
       - Expose with cloudflared: cloudflared.md
       - Troubleshooting: troubleshooting.md
       - Releasing: releasing.md
-  - Design:
+  - Reference:
+      - CLI: cli.md
+      - HTTP API: api.md
+  - Explanation:
       - Architecture: architecture.md
       - Device protocol: device-protocol.md
       - Decision records: adr/index.md

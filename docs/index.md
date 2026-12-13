@@ -4,15 +4,18 @@
 from HTTP webhooks. It is a single Rust binary that talks to the device directly
 over USB.
 
-| If you want to…                              | Read                                    |
-|----------------------------------------------|-----------------------------------------|
-| Build it and light the device once           | [Getting started](getting-started.md)   |
-| Look up a command, flag or colour            | [CLI reference](cli.md)                 |
-| Map HTTP calls to light behaviors            | [Webhooks](webhooks.md)                 |
-| Keep the server running across reboots       | [Run as a service](systemd.md)          |
-| Trigger the light from outside your machine  | [Expose with cloudflared](cloudflared.md) |
-| Fix a device that does not respond           | [Troubleshooting](troubleshooting.md)   |
-| Publish a new version                        | [Releasing](releasing.md)               |
-| See how the binary is structured (C4 model)   | [Architecture](architecture.md)        |
-| Read the reverse-engineered USB protocol    | [Device protocol](device-protocol.md)  |
-| Understand why it is built this way          | [Decision records](adr/index.md)        |
+The docs are organized by what you need:
+
+| Type | If you want to… | Read |
+|------|-----------------|------|
+| **Tutorial** | Learn by doing — build it and light the device | [Getting started](getting-started.md) |
+| **How-to** | Map HTTP calls to light behaviors | [Webhooks](webhooks.md) |
+| **How-to** | Keep the server running across reboots | [Run as a service](systemd.md) |
+| **How-to** | Trigger the light from outside your machine | [Expose with cloudflared](cloudflared.md) |
+| **How-to** | Fix a device that does not respond | [Troubleshooting](troubleshooting.md) |
+| **How-to** | Publish a new version | [Releasing](releasing.md) |
+| **Reference** | Look up a command, flag or colour | [CLI reference](cli.md) |
+| **Reference** | Look up an endpoint, behavior or status code | [HTTP API reference](api.md) |
+| **Explanation** | See how the binary is structured (C4 model) | [Architecture](architecture.md) |
+| **Explanation** | Read the reverse-engineered USB protocol | [Device protocol](device-protocol.md) |
+| **Explanation** | Understand why it is built this way | [Decision records](adr/index.md) |
