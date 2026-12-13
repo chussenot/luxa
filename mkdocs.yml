@@ -1,10 +1,9 @@
 site_name: luxa
 site_description: Notifications you see without looking. A desk light that any script or service can switch on.
-# Published with GitLab Pages (see .gitlab-ci.yml). Change these if the
-# project lives under a different GitLab namespace or name.
-site_url: https://chussenot.gitlab.io/luxa/
-repo_url: https://gitlab.com/chussenot/luxa
-edit_uri: -/edit/master/docs/
+# Published with GitHub Pages (see .github/workflows/pages.yml).
+site_url: https://chussenot.github.io/luxa/
+repo_url: https://github.com/chussenot/luxa
+edit_uri: edit/master/docs/
 
 theme:
   name: material
